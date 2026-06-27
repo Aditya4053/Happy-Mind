@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HappyMind – AI Wellness Companion</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="particles-canvas"></canvas>
+  <div id="app">
+    <!-- 🚀 Dashboard is now the default view -->
+    <div id="view-dashboard" class="view active">
+      <!-- Dashboard content goes here -->
+      <div class="greet-card">
+        <div class="greet-avatar">🧠</div>
+        <div class="greet-info">
+          <h2>Welcome back, Student!</h2>
+          <p>Your wellness journey continues here.</p>
+        </div>
+      </div>
+
+      <!-- Example quick actions -->
+      <div class="quick-row">
+        <a class="qcard" data-target="view-journal">
+          <div class="qcard-icon">📓</div>
+          <div class="qcard-text">
+            <h4>Journal</h4>
+            <p>Write and reflect</p>
+          </div>
+        </a>
+        <a class="qcard" data-target="view-insights">
+          <div class="qcard-icon">📊</div>
+          <div class="qcard-text">
+            <h4>Insights</h4>
+            <p>Track your patterns</p>
+          </div>
+        </a>
+        <a class="qcard" data-target="view-wellness">
+          <div class="qcard-icon">🧘</div>
+          <div class="qcard-text">
+            <h4>Wellness</h4>
+            <p>Mindfulness & coping</p>
+          </div>
+        </a>
+        <a class="qcard" data-target="view-chat">
+          <div class="qcard-icon">💬</div>
+          <div class="qcard-text">
+            <h4>AI Chat</h4>
+            <p>Talk to HappyMind</p>
+          </div>
+        </a>
+      </div>
+
+      <!-- Daily tip -->
+      <div class="tip-card">
+        <div class="tip-icon">🌟</div>
+        <div class="tip-text">
+          <h4>Daily Tip</h4>
+          <p>Loading your motivational boost...</p>
+        </div>
+      </div>
+
+      <!-- Streak widget -->
+      <div class="streak-widget">
+        <div class="streak-num">0</div>
+        <div class="streak-lbl">Day streak</div>
+        <div class="fire">🔥</div>
+      </div>
+    </div>
+
+    <!-- Journal view -->
+    <div id="view-journal" class="view">
+      <div class="journal-layout">
+        <div class="journal-card">
+          <input class="journal-heading" placeholder="Title your entry...">
+          <textarea class="form-control" placeholder="Write your thoughts..."></textarea>
+          <div class="journal-actions">
+            <button class="btn btn-primary">Save Entry</button>
+          </div>
+          <div class="ai-analysis-box">
+            <h4>AI Analysis</h4>
+            <p>Your emotional insights will appear here.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Insights view -->
+    <div id="view-insights" class="view">
+      <div class="insights-grid">
+        <div class="ins-card ins-full">
+          <h3>Emotional Trends</h3>
+          <div class="mood-chart"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Wellness view -->
+    <div id="view-wellness" class="view">
+      <div class="w-tabs">
+        <div class="w-tab active">Coping</div>
+        <div class="w-tab">Mindfulness</div>
+        <div class="w-tab">Motivation</div>
+      </div>
+      <div class="w-panel active">
+        <p>Personalized coping strategies will appear here.</p>
+      </div>
+    </div>
+
+    <!-- Chat view -->
+    <div id="view-chat" class="view">
+      <div class="chat-layout">
+        <div class="chat-top">
+          <div class="chat-av"><img src="assets/icon.png" alt="AI"></div>
+          <div class="chat-top-info">
+            <h3>HappyMind</h3>
+            <p><span class="on-dot"></span> Online</p>
+          </div>
+        </div>
+        <div class="chat-msgs"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/gemini.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
